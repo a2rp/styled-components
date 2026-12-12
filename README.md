@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for styling React applications with styled-components. It starts with CSS and React foundations, then builds up reusable components, themes, TypeScript, testing, server rendering, accessibility, performance, and production practices.
 
-> **Course status:** 16 of 55 chapters complete. Chapters 001–016 are ready; the remaining chapters are planned.
+> **Course status:** 17 of 55 chapters complete. Chapters 001–017 are ready; the remaining chapters are planned.
 
 ## Who this course is for
 
@@ -36,7 +36,7 @@ These notes are for learners who know a little JavaScript and want to style Reac
 | 014 | [Nesting, pseudo-classes, and descendant selectors](chapters/014-nesting-pseudo-classes-and-descendant-selectors.md) | Complete |
 | 015 | [Component selectors and stateful composition](chapters/015-component-selectors-and-stateful-composition.md) | Complete |
 | 016 | [Reusable primitives and component API design](chapters/016-reusable-primitives-and-component-api-design.md) | Complete |
-| 017 | [Global styles, resets, fonts, and CSS baselines](chapters/017-global-styles-resets-fonts-and-css-baselines.md) | Planned |
+| 017 | [Global styles, resets, fonts, and CSS baselines](chapters/017-global-styles-resets-fonts-and-css-baselines.md) | Complete |
 | 018 | [Keyframes and reusable animations](chapters/018-keyframes-and-reusable-animations.md) | Planned |
 | 019 | [Theming concepts and design tokens](chapters/019-theming-concepts-and-design-tokens.md) | Planned |
 | 020 | [ThemeProvider and context-based themes](chapters/020-themeprovider-and-context-based-themes.md) | Planned |
