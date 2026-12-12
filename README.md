@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for styling React applications with styled-components. It starts with CSS and React foundations, then builds up reusable components, themes, TypeScript, testing, server rendering, accessibility, performance, and production practices.
 
-> **Course status:** 50 of 55 chapters complete. Chapters 001–050 are ready; the remaining chapters are planned.
+> **Course status:** 51 of 55 chapters complete. Chapters 001–051 are ready; the remaining chapters are planned.
 
 ## Who this course is for
 
@@ -70,7 +70,7 @@ These notes are for learners who know a little JavaScript and want to style Reac
 | 048 | [Monorepos, duplicate instances, and package resolution](chapters/048-monorepos-duplicate-instances-and-package-resolution.md) | Complete |
 | 049 | [Publishing components and library-author guidance](chapters/049-publishing-components-and-library-author-guidance.md) | Complete |
 | 050 | [Stylelint, editor support, and developer tooling](chapters/050-stylelint-editor-support-and-developer-tooling.md) | Complete |
-| 051 | [Production architecture, maintenance, and review](chapters/051-production-architecture-maintenance-and-review.md) | Planned |
+| 051 | [Production architecture, maintenance, and review](chapters/051-production-architecture-maintenance-and-review.md) | Complete |
 | 052 | [Capstone: build a reusable component library](chapters/052-capstone-build-a-reusable-component-library.md) | Planned |
 | 053 | [Capstone: build an accessible themed dashboard](chapters/053-capstone-build-an-accessible-themed-dashboard.md) | Planned |
 | 054 | [Capstone: server rendering and production readiness](chapters/054-capstone-server-rendering-and-production-readiness.md) | Planned |
