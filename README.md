@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for styling React applications with styled-components. It starts with CSS and React foundations, then builds up reusable components, themes, TypeScript, testing, server rendering, accessibility, performance, and production practices.
 
-> **Course status:** 14 of 55 chapters complete. Chapters 001–014 are ready; the remaining chapters are planned.
+> **Course status:** 15 of 55 chapters complete. Chapters 001–015 are ready; the remaining chapters are planned.
 
 ## Who this course is for
 
@@ -34,7 +34,7 @@ These notes are for learners who know a little JavaScript and want to style Reac
 | 012 | [Extending and reusing styles](chapters/012-extending-and-reusing-styles.md) | Complete |
 | 013 | [Polymorphic components with as](chapters/013-polymorphic-components-with-as.md) | Complete |
 | 014 | [Nesting, pseudo-classes, and descendant selectors](chapters/014-nesting-pseudo-classes-and-descendant-selectors.md) | Complete |
-| 015 | [Component selectors and stateful composition](chapters/015-component-selectors-and-stateful-composition.md) | Planned |
+| 015 | [Component selectors and stateful composition](chapters/015-component-selectors-and-stateful-composition.md) | Complete |
 | 016 | [Reusable primitives and component API design](chapters/016-reusable-primitives-and-component-api-design.md) | Planned |
 | 017 | [Global styles, resets, fonts, and CSS baselines](chapters/017-global-styles-resets-fonts-and-css-baselines.md) | Planned |
 | 018 | [Keyframes and reusable animations](chapters/018-keyframes-and-reusable-animations.md) | Planned |
