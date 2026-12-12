@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for styling React applications with styled-components. It starts with CSS and React foundations, then builds up reusable components, themes, TypeScript, testing, server rendering, accessibility, performance, and production practices.
 
-> **Course status:** 4 of 55 chapters complete. Chapters 001–004 are ready; the remaining chapters are planned.
+> **Course status:** 5 of 55 chapters complete. Chapters 001–005 are ready; the remaining chapters are planned.
 
 ## Who this course is for
 
@@ -24,7 +24,7 @@ These notes are for learners who know a little JavaScript and want to style Reac
 | 002 | [React components and CSS foundations](chapters/002-react-components-and-css-foundations.md) | Complete |
 | 003 | [CSS-in-JS concepts and tradeoffs](chapters/003-css-in-js-concepts-and-tradeoffs.md) | Complete |
 | 004 | [Installation, version, and project setup](chapters/004-installation-version-and-project-setup.md) | Complete |
-| 005 | [Your first styled component](chapters/005-your-first-styled-component.md) | Planned |
+| 005 | [Your first styled component](chapters/005-your-first-styled-component.md) | Complete |
 | 006 | [Tagged template literals and CSS syntax](chapters/006-tagged-template-literals-and-css-syntax.md) | Planned |
 | 007 | [Styling HTML elements and semantic markup](chapters/007-styling-html-elements-and-semantic-markup.md) | Planned |
 | 008 | [Styling custom React components](chapters/008-styling-custom-react-components.md) | Planned |
