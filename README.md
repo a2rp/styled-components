@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for styling React applications with styled-components. It starts with CSS and React foundations, then builds up reusable components, themes, TypeScript, testing, server rendering, accessibility, performance, and production practices.
 
-> **Course status:** 11 of 55 chapters complete. Chapters 001–011 are ready; the remaining chapters are planned.
+> **Course status:** 12 of 55 chapters complete. Chapters 001–012 are ready; the remaining chapters are planned.
 
 ## Who this course is for
 
@@ -31,7 +31,7 @@ These notes are for learners who know a little JavaScript and want to style Reac
 | 009 | [Dynamic styles from component props](chapters/009-dynamic-styles-from-component-props.md) | Complete |
 | 010 | [Transient props and safe DOM attributes](chapters/010-transient-props-and-safe-dom-attributes.md) | Complete |
 | 011 | [Attrs, defaults, and component configuration](chapters/011-attrs-defaults-and-component-configuration.md) | Complete |
-| 012 | [Extending and reusing styles](chapters/012-extending-and-reusing-styles.md) | Planned |
+| 012 | [Extending and reusing styles](chapters/012-extending-and-reusing-styles.md) | Complete |
 | 013 | [Polymorphic components with as](chapters/013-polymorphic-components-with-as.md) | Planned |
 | 014 | [Nesting, pseudo-classes, and descendant selectors](chapters/014-nesting-pseudo-classes-and-descendant-selectors.md) | Planned |
 | 015 | [Component selectors and stateful composition](chapters/015-component-selectors-and-stateful-composition.md) | Planned |
