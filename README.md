@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for styling React applications with styled-components. It starts with CSS and React foundations, then builds up reusable components, themes, TypeScript, testing, server rendering, accessibility, performance, and production practices.
 
-> **Course status:** 44 of 55 chapters complete. Chapters 001–044 are ready; the remaining chapters are planned.
+> **Course status:** 45 of 55 chapters complete. Chapters 001–045 are ready; the remaining chapters are planned.
 
 ## Who this course is for
 
@@ -64,7 +64,7 @@ These notes are for learners who know a little JavaScript and want to style Reac
 | 042 | [Security, CSS injection, and untrusted input](chapters/042-security-css-injection-and-untrusted-input.md) | Complete |
 | 043 | [styled-components for React Native](chapters/043-styled-components-for-react-native.md) | Complete |
 | 044 | [Web versus native styling and platform limits](chapters/044-web-versus-native-styling-and-platform-limits.md) | Complete |
-| 045 | [Migrating from styled-components v5 to v6](chapters/045-migrating-from-styled-components-v5-to-v6.md) | Planned |
+| 045 | [Migrating from styled-components v5 to v6](chapters/045-migrating-from-styled-components-v5-to-v6.md) | Complete |
 | 046 | [Understanding v7 alpha and planning upgrades](chapters/046-understanding-v7-alpha-and-planning-upgrades.md) | Planned |
 | 047 | [Troubleshooting hydration and style flicker](chapters/047-troubleshooting-hydration-and-style-flicker.md) | Planned |
 | 048 | [Monorepos, duplicate instances, and package resolution](chapters/048-monorepos-duplicate-instances-and-package-resolution.md) | Planned |
