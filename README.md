@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for styling React applications with styled-components. It starts with CSS and React foundations, then builds up reusable components, themes, TypeScript, testing, server rendering, accessibility, performance, and production practices.
 
-> **Course status:** 54 of 55 chapters complete. Chapters 001–054 are ready; the remaining chapter is planned.
+> **Course status:** 55 of 55 chapters complete. Chapters 001–055 are ready.
 
 ## Who this course is for
 
@@ -74,7 +74,7 @@ These notes are for learners who know a little JavaScript and want to style Reac
 | 052 | [Capstone: build a reusable component library](chapters/052-capstone-build-a-reusable-component-library.md) | Complete |
 | 053 | [Capstone: build an accessible themed dashboard](chapters/053-capstone-build-an-accessible-themed-dashboard.md) | Complete |
 | 054 | [Capstone: server rendering and production readiness](chapters/054-capstone-server-rendering-and-production-readiness.md) | Complete |
-| 055 | [Glossary, final review, and practice challenges](chapters/055-glossary-final-review-and-practice-challenges.md) | Planned |
+| 055 | [Glossary, final review, and practice challenges](chapters/055-glossary-final-review-and-practice-challenges.md) | Complete |
 
 ## Version and reference policy
 
