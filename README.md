@@ -57,7 +57,7 @@ These notes are for learners who know a little JavaScript and want to style Reac
 | 035 | [Server-side rendering with ServerStyleSheets](chapters/035-server-side-rendering-with-serverstylesheets.md) | Complete |
 | 036 | [Streaming rendering and React integration](chapters/036-streaming-rendering-and-react-integration.md) | Complete |
 | 037 | [Next.js App Router and server-rendering integration](chapters/037-nextjs-app-router-and-server-rendering-integration.md) | Complete |
-| 038 | [React Server Components and theming boundaries](chapters/038-react-server-components-and-theming-boundaries.md) | Planned |
+| 038 | [React Server Components and theming boundaries](chapters/038-react-server-components-and-theming-boundaries.md) | Complete |
 | 039 | [Vite, Babel, and SWC tooling](chapters/039-vite-babel-and-swc-tooling.md) | Planned |
 | 040 | [Component identifiers, display names, and build output](chapters/040-component-identifiers-displaynames-and-build-output.md) | Planned |
 | 041 | [StyleSheetManager, prefixing, and Stylis plugins](chapters/041-style-sheet-manager-prefixing-and-stylis-plugins.md) | Planned |
