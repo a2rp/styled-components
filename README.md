@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for styling React applications with styled-components. It starts with CSS and React foundations, then builds up reusable components, themes, TypeScript, testing, server rendering, accessibility, performance, and production practices.
 
-> **Course status:** 32 of 55 chapters complete. Chapters 001–032 are ready; the remaining chapters are planned.
+> **Course status:** 33 of 55 chapters complete. Chapters 001–033 are ready; the remaining chapters are planned.
 
 ## Who this course is for
 
@@ -52,7 +52,7 @@ These notes are for learners who know a little JavaScript and want to style Reac
 | 030 | [Cascade, specificity, and debugging styles](chapters/030-cascade-specificity-and-debugging-styles.md) | Complete |
 | 031 | [Accessibility and user-preference-aware styling](chapters/031-accessibility-and-user-preference-aware-styling.md) | Complete |
 | 032 | [Testing styled-components with React testing tools](chapters/032-testing-styled-components-with-react-testing-tools.md) | Complete |
-| 033 | [Testing theme variants and rendered behavior](chapters/033-testing-theme-variants-and-rendered-behavior.md) | Planned |
+| 033 | [Testing theme variants and rendered behavior](chapters/033-testing-theme-variants-and-rendered-behavior.md) | Complete |
 | 034 | [Performance, caching, and dynamic rule cardinality](chapters/034-performance-caching-and-dynamic-rule-cardinality.md) | Planned |
 | 035 | [Server-side rendering with ServerStyleSheets](chapters/035-server-side-rendering-with-serverstylesheets.md) | Planned |
 | 036 | [Streaming rendering and React integration](chapters/036-streaming-rendering-and-react-integration.md) | Planned |
