@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for styling React applications with styled-components. It starts with CSS and React foundations, then builds up reusable components, themes, TypeScript, testing, server rendering, accessibility, performance, and production practices.
 
-> **Course status:** 35 of 55 chapters complete. Chapters 001–035 are ready; the remaining chapters are planned.
+> **Course status:** 36 of 55 chapters complete. Chapters 001–036 are ready; the remaining chapters are planned.
 
 ## Who this course is for
 
@@ -55,7 +55,7 @@ These notes are for learners who know a little JavaScript and want to style Reac
 | 033 | [Testing theme variants and rendered behavior](chapters/033-testing-theme-variants-and-rendered-behavior.md) | Complete |
 | 034 | [Performance, caching, and dynamic rule cardinality](chapters/034-performance-caching-and-dynamic-rule-cardinality.md) | Complete |
 | 035 | [Server-side rendering with ServerStyleSheets](chapters/035-server-side-rendering-with-serverstylesheets.md) | Complete |
-| 036 | [Streaming rendering and React integration](chapters/036-streaming-rendering-and-react-integration.md) | Planned |
+| 036 | [Streaming rendering and React integration](chapters/036-streaming-rendering-and-react-integration.md) | Complete |
 | 037 | [Next.js App Router and server-rendering integration](chapters/037-nextjs-app-router-and-server-rendering-integration.md) | Planned |
 | 038 | [React Server Components and theming boundaries](chapters/038-react-server-components-and-theming-boundaries.md) | Planned |
 | 039 | [Vite, Babel, and SWC tooling](chapters/039-vite-babel-and-swc-tooling.md) | Planned |
