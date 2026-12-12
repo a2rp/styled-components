@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for styling React applications with styled-components. It starts with CSS and React foundations, then builds up reusable components, themes, TypeScript, testing, server rendering, accessibility, performance, and production practices.
 
-> **Course status:** 36 of 55 chapters complete. Chapters 001â€“036 are ready; the remaining chapters are planned.
+> **Course status:** 42 of 55 chapters complete. Chapters 001–042 are ready; the remaining chapters are planned.
 
 ## Who this course is for
 
@@ -61,7 +61,7 @@ These notes are for learners who know a little JavaScript and want to style Reac
 | 039 | [Vite, Babel, and SWC tooling](chapters/039-vite-babel-and-swc-tooling.md) | Complete |
 | 040 | [Component identifiers, display names, and build output](chapters/040-component-identifiers-displaynames-and-build-output.md) | Complete |
 | 041 | [StyleSheetManager, prefixing, and Stylis plugins](chapters/041-style-sheet-manager-prefixing-and-stylis-plugins.md) | Complete |
-| 042 | [Security, CSS injection, and untrusted input](chapters/042-security-css-injection-and-untrusted-input.md) | Planned |
+| 042 | [Security, CSS injection, and untrusted input](chapters/042-security-css-injection-and-untrusted-input.md) | Complete |
 | 043 | [styled-components for React Native](chapters/043-styled-components-for-react-native.md) | Planned |
 | 044 | [Web versus native styling and platform limits](chapters/044-web-versus-native-styling-and-platform-limits.md) | Planned |
 | 045 | [Migrating from styled-components v5 to v6](chapters/045-migrating-from-styled-components-v5-to-v6.md) | Planned |
