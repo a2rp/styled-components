@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for styling React applications with styled-components. It starts with CSS and React foundations, then builds up reusable components, themes, TypeScript, testing, server rendering, accessibility, performance, and production practices.
 
-> **Course status:** 24 of 55 chapters complete. Chapters 001–024 are ready; the remaining chapters are planned.
+> **Course status:** 25 of 55 chapters complete. Chapters 001–025 are ready; the remaining chapters are planned.
 
 ## Who this course is for
 
@@ -44,7 +44,7 @@ These notes are for learners who know a little JavaScript and want to style Reac
 | 022 | [CSS custom properties and createTheme](chapters/022-css-custom-properties-and-createtheme.md) | Complete |
 | 023 | [Variants and scalable dynamic style patterns](chapters/023-variants-and-scalable-dynamic-style-patterns.md) | Complete |
 | 024 | [Responsive design and media queries](chapters/024-responsive-design-and-media-queries.md) | Complete |
-| 025 | [TypeScript setup and theme typing](chapters/025-typescript-setup-and-theme-typing.md) | Planned |
+| 025 | [TypeScript setup and theme typing](chapters/025-typescript-setup-and-theme-typing.md) | Complete |
 | 026 | [Typing component props and polymorphic usage](chapters/026-typing-component-props-and-polymorphic-usage.md) | Planned |
 | 027 | [Refs, forwarding, and component interoperability](chapters/027-refs-forwarding-and-component-interoperability.md) | Planned |
 | 028 | [Style objects and the css helper](chapters/028-style-objects-and-the-css-helper.md) | Planned |
