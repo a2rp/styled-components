@@ -21,7 +21,7 @@ const ResourceLink = styled.a`
   color: #1d4ed8;
   text-decoration: none;
 
-  &:hover $`{Icon} {
+  &:hover ${Icon} {
     color: #0f172a;
   }
 
@@ -57,7 +57,7 @@ const CardLink = styled.a`
   color: #0f172a;
   text-decoration: none;
 
-  &:hover $`{Icon} {
+  &:hover ${Icon} {
     transform: translateX(0.2rem);
   }
 `;
@@ -126,8 +126,8 @@ const ArticleCardLink = styled.a`
   border-radius: 0.75rem;
   text-decoration: none;
 
-  &:hover $`{CardTitle},
-  &:focus-visible $`{CardTitle} {
+  &:hover ${CardTitle},
+  &:focus-visible ${CardTitle} {
     text-decoration: underline;
     text-underline-offset: 0.15em;
   }
