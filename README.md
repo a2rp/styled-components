@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for styling React applications with styled-components. It starts with CSS and React foundations, then builds up reusable components, themes, TypeScript, testing, server rendering, accessibility, performance, and production practices.
 
-> **Course status:** 47 of 55 chapters complete. Chapters 001–047 are ready; the remaining chapters are planned.
+> **Course status:** 48 of 55 chapters complete. Chapters 001–048 are ready; the remaining chapters are planned.
 
 ## Who this course is for
 
@@ -67,7 +67,7 @@ These notes are for learners who know a little JavaScript and want to style Reac
 | 045 | [Migrating from styled-components v5 to v6](chapters/045-migrating-from-styled-components-v5-to-v6.md) | Complete |
 | 046 | [Understanding v7 alpha and planning upgrades](chapters/046-understanding-v7-alpha-and-planning-upgrades.md) | Complete |
 | 047 | [Troubleshooting hydration and style flicker](chapters/047-troubleshooting-hydration-and-style-flicker.md) | Complete |
-| 048 | [Monorepos, duplicate instances, and package resolution](chapters/048-monorepos-duplicate-instances-and-package-resolution.md) | Planned |
+| 048 | [Monorepos, duplicate instances, and package resolution](chapters/048-monorepos-duplicate-instances-and-package-resolution.md) | Complete |
 | 049 | [Publishing components and library-author guidance](chapters/049-publishing-components-and-library-author-guidance.md) | Planned |
 | 050 | [Stylelint, editor support, and developer tooling](chapters/050-stylelint-editor-support-and-developer-tooling.md) | Planned |
 | 051 | [Production architecture, maintenance, and review](chapters/051-production-architecture-maintenance-and-review.md) | Planned |
