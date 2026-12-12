@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for styling React applications with styled-components. It starts with CSS and React foundations, then builds up reusable components, themes, TypeScript, testing, server rendering, accessibility, performance, and production practices.
 
-> **Course status:** 21 of 55 chapters complete. Chapters 001–021 are ready; the remaining chapters are planned.
+> **Course status:** 22 of 55 chapters complete. Chapters 001–022 are ready; the remaining chapters are planned.
 
 ## Who this course is for
 
@@ -41,7 +41,7 @@ These notes are for learners who know a little JavaScript and want to style Reac
 | 019 | [Theming concepts and design tokens](chapters/019-theming-concepts-and-design-tokens.md) | Complete |
 | 020 | [ThemeProvider and context-based themes](chapters/020-themeprovider-and-context-based-themes.md) | Complete |
 | 021 | [Building light, dark, and brand themes](chapters/021-building-light-dark-and-brand-themes.md) | Complete |
-| 022 | [CSS custom properties and createTheme](chapters/022-css-custom-properties-and-createtheme.md) | Planned |
+| 022 | [CSS custom properties and createTheme](chapters/022-css-custom-properties-and-createtheme.md) | Complete |
 | 023 | [Variants and scalable dynamic style patterns](chapters/023-variants-and-scalable-dynamic-style-patterns.md) | Planned |
 | 024 | [Responsive design and media queries](chapters/024-responsive-design-and-media-queries.md) | Planned |
 | 025 | [TypeScript setup and theme typing](chapters/025-typescript-setup-and-theme-typing.md) | Planned |
