@@ -2,7 +2,7 @@
 
 A practical, beginner-friendly course for styling React applications with styled-components. It starts with CSS and React foundations, then builds up reusable components, themes, TypeScript, testing, server rendering, accessibility, performance, and production practices.
 
-> **Course status:** 26 of 55 chapters complete. Chapters 001–026 are ready; the remaining chapters are planned.
+> **Course status:** 27 of 55 chapters complete. Chapters 001–027 are ready; the remaining chapters are planned.
 
 ## Who this course is for
 
@@ -46,7 +46,7 @@ These notes are for learners who know a little JavaScript and want to style Reac
 | 024 | [Responsive design and media queries](chapters/024-responsive-design-and-media-queries.md) | Complete |
 | 025 | [TypeScript setup and theme typing](chapters/025-typescript-setup-and-theme-typing.md) | Complete |
 | 026 | [Typing component props and polymorphic usage](chapters/026-typing-component-props-and-polymorphic-usage.md) | Complete |
-| 027 | [Refs, forwarding, and component interoperability](chapters/027-refs-forwarding-and-component-interoperability.md) | Planned |
+| 027 | [Refs, forwarding, and component interoperability](chapters/027-refs-forwarding-and-component-interoperability.md) | Complete |
 | 028 | [Style objects and the css helper](chapters/028-style-objects-and-the-css-helper.md) | Planned |
 | 029 | [Integrating existing CSS and third-party components](chapters/029-integrating-existing-css-and-third-party-components.md) | Planned |
 | 030 | [Cascade, specificity, and debugging styles](chapters/030-cascade-specificity-and-debugging-styles.md) | Planned |
